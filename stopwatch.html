@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project One</title>
+    <style>
+       *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 100;
+      }
+      body {
+        background-color: #f0f0f0;
+      }
+      h1 {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 1.5rem;
+        width: 500px;
+        margin: auto;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: #f0f0f0;
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+      }
+      #display {
+        font-size: 3rem;
+        margin-bottom: 20px;
+      }
+      button {
+        padding: 10px 20px;
+        margin: 20px 5px;
+        font-size: 1.2rem;
+        border: none;
+        border-radius: 5px;
+        background-color: hsl(211, 100%, 90%);
+        color: black;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+      }
+      button[disabled="true"] {
+        background-color: #ccc;
+        cursor: not-allowed;
+      }
+      .timelaps {
+        margin-top: 30px;
+        padding: 10px;
+        border-top: 2px solid #ccc;
+      }
+      .timelaps h2 {
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      .timelaps li {
+        font-size: 1.2rem;
+        margin: 5px 0;
+        padding: 5px;
+        background-color: #e0e0e0;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Stop Watch & Timelaps</h1>
+    <div class="container">
+      <h3 id="display">00:00</h3>
+      <div class="button">
+        <button id="start">Start</button> 
+        <button id="stop">Stop</button>
+        <button id="timelap">timelaps</button> 
+        <button id="reset">Reset</button>
+      </div>
+      <div class="timelaps">
+        <h2>Timelaps</h2>
+        <ul id="timelaps-list">
+        </ul>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
